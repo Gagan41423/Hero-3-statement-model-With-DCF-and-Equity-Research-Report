@@ -7,9 +7,9 @@ An independent equity research project on Hero MotoCorp Ltd (NSE: HEROMOTOCO): a
 Educational project. Not investment advice. The author is a finance student [and is not a SEBI-registered research analyst]. Do not use this work to make investment decisions.
 
 Open the work
-File	What it is	Link
-Equity Research Report (PDF, 17 pages)	Full report: thesis, industry, forecasts, valuation, risks, governance	View report-https://drive.google.com/file/d/18xKBQTd2ZtB7VT9JdfzLTCnMNDhpj_Gq/view?usp=drive_link
-  3-Statement and DCF Model (Excel)	Linked IS, BS, CF, WACC, DCF, comps, scenarios and checks	View model-https://docs.google.com/spreadsheets/d/1LlsPuccHh1pb2MJupFJ-h5Q1zNTd_4q6/edit?usp=drive_link&ouid=110407090067313468267&rtpof=true&sd=true
+## 🔗 Model & Report Access
+* **Equity Research Report (PDF, 17 pages)	Full report: thesis, industry, forecasts, valuation, risks, governance	View report:** [Hero_Equity_Research_Report.pdf](https://drive.google.com/file/d/18xKBQTd2ZtB7VT9JdfzLTCnMNDhpj_Gq/view?usp=drive_link) *(View-only preview with download/copy restricted; sheet structure and formulas protected)*
+* ** 3-Statement and DCF Model (Excel)	Linked IS, BS, CF, WACC, DCF, comps, scenarios and checks	View model:** [Hero_Three_statement_DCF_Model](https://docs.google.com/spreadsheets/d/1LlsPuccHh1pb2MJupFJ-h5Q1zNTd_4q6/edit?usp=drive_link&ouid=110407090067313468267&rtpof=true&sd=true) *(included in this repositor)*
 
 Both files are hosted on Google Drive (view access only). 
 Result at a glance
