@@ -71,4 +71,4 @@ Skills demonstrated
 
 Author
 
-Gagan Shrivastava: MBA (Finance) at NMIMS. CFI certified: FMVA, CMSA, CBCA. LinkedIn | Gaganshrivastava202@gmail.com
+Gagan Shrivastava: MBA (Finance) at NMIMS. CFI certified: FMVA, CMSA, CBCA. * **LinkedIn:**[www.linkedin.com/in/gaganshrivastava] | Gaganshrivastava202@gmail.com
